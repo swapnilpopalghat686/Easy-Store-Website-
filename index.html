@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/main.css">
+<style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+    }
+
+    .home-section {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      padding: 40px;
+    }
+
+    .container {
+      background: #ffffffcc;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      padding: 40px;
+      width: 80%;
+      max-width: 1000px;
+    }
+
+    .slides {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .slide {
+      flex: 1;
+      background: white;
+      height: 300px;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .slide:hover {
+      transform: scale(1.03);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #334e68;
+    }
+
+    /*abc*/
+     /*<script src="https://cdn.tailwindcss.com"></script>*/
+  <style>
+    .slider-track {
+      display: flex;
+      transition: transform 0.1s ease-in-out;
+    }
+
+    .slider-item {
+      min-width: 100%;
+    }
+  </style>
+ 
+    
+    <!-- bootstrap cdn link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+<body class="bg-gray-100">
+
+
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow p-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold text-blue-600">EasyStore</h1>
+    <ul class="flex gap-6 text-center">
+      <li><a href="#" class="text-gray-700 hover:text-blue-600">Home</a></li>
+      <li><a href="#" class="text-gray-700 hover:text-blue-600">Products</a></li>
+      <li><a href="#" class="text-gray-700 hover:text-blue-600">Category</a></li>
+      <li><a href="#" class="text-gray-700 hover:text-blue-600">Cart</a></li>
+      <li><a href="#" class="text-gray-700 hover:text-blue-600">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Homepage Offer Background -->
+  <section class="bg-blue-100 text-center py-12">
+    <h2 class="text-4xl font-bold text-blue-800">Exclusive Offers This Week!</h2>
+    <p class="text-gray-700 mt-2">Up to 50% off on selected items.</p>
+  </section>
+
+  <div class="frame">
+    
+    <div class="vertical-text">Design By Swapnil Popalghat</div>
+  </div>
+
+  <!-- Auto Slide Section -->
+  <section class="overflow-hidden relative w-full max-w-6xl mx-auto mt-8">
+    <div id="slider" class="slider-track">
+      <!-- Slide 1 -->
+      <div class="slider-item p-4">
+        <div class="bg-white shadow-md rounded-lg p-6 text-center">
+          <h3 class="text-xl font-semibold mb-2">Men's </h3>
+          <div class="flex gap-4">
+  <a href=""><img src="img/SBC_2._CB544052119_.png" alt="Image 1" class="w-48 h-48 object-cover"></a>
+  <a href=""><img src="img/SBC_7._CB544052119_.png" alt="Image 3" class="w-48 h-48 object-cover"></a>
+  <a href=""><img src="img/SBC_8._CB544052119_.png" alt="Image 3" class="w-48 h-48 object-cover"></a>
+  <a href=""><img src="img/SBC_3._CB544052119_.png" alt="Image 3" class="w-48 h-48 object-cover"></a>
+  <a href=""><img src="img/SBC_4._CB544052119_.png" alt="Image 2" class="w-48 h-48 object-cover"></a>
+</div>
+
+
+          
+          <a href=" "><p class="text-gray-600"style="margin-top: 10px;"><button type="button" class="btn btn-primary">Product description here.</button></p></a>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slider-item p-4">
+        <div class="bg-white shadow-md rounded-lg p-6 text-center">
+          <h3 class="text-xl font-semibold mb-2">Women's</h3>
+          <div class="flex gap-4">
+  <a href=""><img src="img/woman/SBC_3._CB544074864_.png" alt="Image 1" class="w-48 h-48 object-cover"></a>
+  <a href=""><img src="img/woman/SBC_6._CB544074864_.png" alt="Image 2" class="w-48 h-48 object-cover"></a>
+  <a href=""><img src="img/woman/SBC_7._CB544074864_.png" alt="Image 3" class="w-48 h-48 object-cover"></a>
+  <a href=""><img src="img/woman/SBC_8._CB544074864_.png" alt="Image 3" class="w-48 h-48 object-cover"></a>
+  <a href=""><img src="img/woman/SBC_9._CB544074864_.png" alt="Image 3" class="w-48 h-48 object-cover"></a>
+</div>
+
+        <a href=""><p class="text-gray-600"style="margin-top: 10px;"><button type="button" class="btn btn-primary">Product description here.</button></p></a>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="slider-item p-4">
+        <div class="bg-white shadow-md rounded-lg p-6 text-center">
+          <h3 class="text-xl font-semibold mb-2">Kid's</h3>
+
+           <div class="flex gap-4">
+ <a href=""> <img src="img/kids/2.jpg" alt="Image 1" class="w-48 h-48 object-cover"></a>
+  <a href=""><img src="img/kids/1.jpg" alt="Image 2" class="w-48 h-48 object-cover"></a>
+  <a href=""><img src="img/kids/3.jpg" alt="Image 3" class="w-48 h-48 object-cover"></a>
+  <a href=""><img src="img/kids/4.jpg" alt="Image 3" class="w-48 h-48 object-cover"></a>
+  <a href=""><img src="img/kids/5.jpg" alt="Image 3" class="w-48 h-48 object-cover"></a>
+</div>
+
+          <a href=""><p class="text-gray-600" style="margin-top: 10px;"><button type="button" class="btn btn-primary">Product description here.</button></p></a>
+        </div>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="slider-item p-4">
+        <div class="bg-white shadow-md rounded-lg p-6 text-center">
+          <h3 class="text-xl font-semibold mb-2">Sportswear</h3>
+
+          <div class="flex gap-4">
+  <a href=""><img src="img/sports wear/brands_02._SY530_QL85_.jpg" alt="Image 1" class="w-48 h-48 object-cover"></a>
+  <a href=""><img src="img/sports wear/brands_03._SY530_QL85_.jpg" alt="Image 2" class="w-48 h-48 object-cover"></a>
+  <a href=""><img src="img/sports wear/brands_04._CB637448834_.jpg" alt="Image 3" class="w-48 h-48 object-cover"></a>
+  <a href=""><img src="img/sports wear/brands_05._SY530_QL85_.jpg" alt="Image 3" class="w-48 h-48 object-cover"></a>
+  <a href=""><img src="img/sports wear/campus_06._SY530_QL85_.jpg" alt="Image 3" class="w-48 h-48 object-cover"></a>
+</div>
+
+          <a href=""></a><p class="text-gray-600" style="margin-top: 10px;"><button type="button" class="btn btn-primary">Product description here.</button></p></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!--cards -->
+  <div class="h1">
+  <h1>
+    Related to items you've viewed <a href="#">see more</a>
+  </h1>
+  </div>
+  <hr/>
+  <br/>
+  <div class="card-container">
+    <!-- Repeat this .card 4 times -->
+    <div class="card">
+      <img src="img/related/513Gd3jLkyL._AC_UL330_SR330,330_.jpg" alt="Card image">
+      <div class="card-body">
+        <h3>Card title</h3>
+        
+
+        <p>U TURN Men's Cotton Casual Printed Striped Stylish Latest T-Shirt for Men
+U TURN Men's Cotton Casual Printed Striped Stylish Latest T-Shirt for Men</p>
+      </div>
+      <ul class="card-list">
+        <li><button type="button" class="btn btn-danger">75% off
+</button></li>
+        <li><p>Price: &#8377; 721 with Discount</p>
+</li>
+        <li>M.R.P:<del>&#8377; 1278</del></li>
+      </ul>
+      <div class="card-footer">
+        <a href="#"><button type="button" class="btn btn-warning">Add To Cart</button></a>
+        <a href="#"><button type="button" class="btn btn-warning">Buy Now</button></a>
+      </div>
+    </div>
+
+    <!-- You can copy the above card block 3 more times -->
+    <div class="card">
+      <img src="img/related/51b3bcIVSzL._AC_UL330_SR330,330_.jpg" alt="Card image">
+      <div class="card-body">
+        <h3>Card title</h3>
+        <p>U TURN Men's Cotton Casual Printed Striped Stylish Latest T-Shirt for Men
+U TURN Men's Cotton Casual Printed Striped Stylish Latest T-Shirt for Men</p>
+      </div>
+      <ul class="card-list">
+        <li><button type="button" class="btn btn-danger">75% off
+</button></li>
+        <li><p>Price: &#8377; 620 with Discount</p></li>
+        <li>M.R.P:<del>&#8377; 999</del></li>
+      </ul>
+      <div class="card-footer">
+        <a href="#"><button type="button" class="btn btn-warning">Add To Cart</button></a>
+        <a href="#"><button type="button" class="btn btn-warning">Buy Now</button></a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="img/related/51efXl8NOnL._AC_UL330_SR330,330_.jpg" alt="Card image">
+      <div class="card-body">
+        <h3>Card title</h3>
+        <p>U TURN Men's Cotton Casual Printed Striped Stylish Latest T-Shirt for Men
+U TURN Men's Cotton Casual Printed Striped Stylish Latest T-Shirt for Men</p>
+      </div>
+      <ul class="card-list">
+        <li><button type="button" class="btn btn-danger">75% off
+</button></li>
+        <li><p>Price: &#8377; 689 with Discount</p></li>
+        <li>M.R.P:<del>&#8377; 1999</del></li>
+      </ul>
+      <div class="card-footer">
+        <a href="#"><button type="button" class="btn btn-warning">Add To Cart</button></a>
+        <a href="#"><button type="button" class="btn btn-warning">Buy Now</button></a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="img/related/71Jli-Yjv2L._AC_UL330_SR330,330_.jpg" alt="Card image">
+      <div class="card-body">
+        <h3>Card title</h3>
+        <p>U TURN Men's Cotton Casual Printed Striped Stylish Latest T-Shirt for Men
+U TURN Men's Cotton Casual Printed Striped Stylish Latest T-Shirt for Men</p>
+      </div>
+      <ul class="card-list">
+        <li><button type="button" class="btn btn-danger">75% off
+</button></li>
+        <li><p>Price: &#8377; 799 with Discount</p></li>
+        <li>M.R.P:<del>&#8377; 1399</del></li>
+      </ul>
+      <div class="card-footer">
+        <a href="#"><button type="button" class="btn btn-warning">Add To Cart</button></a>
+        <a href="#"><button type="button" class="btn btn-warning">Buy Now</button></a>
+      </div>
+    </div>
+  </div>
+
+  <!--sign in form-->
+
+  <div class="signin-container">
+  <form class="signin-form">
+    <h2>Customer Sign In</h2>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password" required>
+
+    <button type="submit">Sign In</button>
+
+    <div class="signin-links">
+      <a href="#">Forgot Password?</a>
+      <span> | </span>
+      <a href="#">Create Account</a>
+    </div>
+  </form>
+</div>
+
+  <!-- Footer -->
+
+  <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>About Us</h3>
+      <p>We Shop/search awesome products with clean and great in easystore.</p>
+    </div>
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact">
+      <h3>Contact</h3>
+      <p>Email: easystore001@gmail.com</p>
+      <p>Phone: +91 9067823609</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 EasyStore. All rights reserved.</p>
+  </div>
+</footer>
+
+ 
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://cdn.tailwindcss.com"></script>
+<!--boostrap jquery cdn link-->
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+    
+</body>
+</html>
