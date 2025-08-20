@@ -27,7 +27,7 @@ This project demonstrates clean design, proper layout structure, and styling tec
 
 
 ## folder structure
-project-name/
+project-Easy store 
 │── index.html      # Main HTML file
 │── style.css       # Main CSS file
 │── assets/         # Images, fonts, etc.
